@@ -1,0 +1,9 @@
+# Canonical runtime and development dependencies for ResearchIQ.
+# Install with: python -m pip install -r requirements.txt
+
+streamlit>=1.39.0
+pypdf>=4.0.0
+chromadb>=1.0.0
+python-dotenv>=1.0.0
+google-genai>=1.0.0
+pytest>=8.0.0
